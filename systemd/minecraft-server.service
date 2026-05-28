@@ -1,0 +1,14 @@
+[Unit]
+Description=Minecraft Fabric Server
+After=network.target
+
+[Service]
+Type=simple
+User=minecraft
+WorkingDirectory=/home/minecraft/minecraft-server
+ExecStart=/usr/bin/java -Xmx4G -Xms2G -jar fabric-server-launch.jar nogui
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

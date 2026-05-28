@@ -1,0 +1,16 @@
+[Unit]
+Description=Minecraft Discord Bot API
+After=network.target
+
+[Service]
+Type=simple
+User=minecraft
+WorkingDirectory=/home/minecraft/bot
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+EnvironmentFile=/home/minecraft/bot/.env
+
+[Install]
+WantedBy=multi-user.target

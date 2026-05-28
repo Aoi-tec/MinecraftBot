@@ -22,3 +22,20 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Node.js
+bot/node_modules/
+bot/.env
+bot/bot.db
+bot/bot.db-shm
+bot/bot.db-wal
+
+# Gradle
+fabric-bridge/.gradle/
+fabric-bridge/build/
+fabric-bridge/.idea/
+fabric-bridge/run/
+
+# OS
+.DS_Store
+Thumbs.db

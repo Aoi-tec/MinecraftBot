@@ -1,0 +1,13 @@
+{
+  "serverId": "main",
+  "apiUrl": "http://127.0.0.1:3000",
+  "sharedSecretEnv": "MC_BRIDGE_SHARED_SECRET",
+  "sharedSecretFile": "/run/secrets/mc_bridge_secret",
+  "features": {
+    "chatEvents": true,
+    "joinLeaveEvents": true,
+    "linkCommand": true,
+    "metrics": true
+  },
+  "metricsIntervalSeconds": 10
+}

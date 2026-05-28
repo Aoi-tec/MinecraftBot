@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fabric-bridge",
+  "version": "${version}",
+  "name": "Fabric Bridge",
+  "description": "Bridges Minecraft internal events to an external Node.js Web API.",
+  "authors": ["DRcode8298"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.example.mcbridge.BridgeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4"
+  }
+}
